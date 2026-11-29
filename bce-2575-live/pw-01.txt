@@ -1,0 +1,17 @@
+# pw01-feed pw01-list
+535ec2d5094f8ab2e4ee52a77e347b77740760c4c20174902e0661c8ddd3a5c3
+a5449acd848990f6640435a45d555821eda3514dd300de9c39b6484d7af43e6f
+b2544ca19ce9cfc16528308caa8669f8
+38a04d9a6aebfc59bf8857a08db7bc71
+198.18.1.11
+198.18.1.12
+2001:db8:1::11
+2001:db8:1::12
+198.19.1.0/24
+198.19.1.128/25
+2001:db8:1:a::/64
+2001:db8:1:b::/64
+c2-pw01.bce-qa.example
+beacon-pw01.bce-qa.example
+https://drop-pw01.bce-qa.example/payload/run.exe
+http://phish-pw01.bce-qa.example/login.php?id=42
