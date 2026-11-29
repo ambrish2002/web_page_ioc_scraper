@@ -7,11 +7,9 @@
 198.18.124.12
 2001:db8:7c::11
 2001:db8:7c::12
-198.19.124.0/24
 198.19.124.128/25
 2001:db8:7c:a::/64
 2001:db8:7c:b::/64
 c2-rt04.bce-qa.example
-beacon-rt04.bce-qa.example
 https://drop-rt04.bce-qa.example/payload/run.exe
 http://phish-rt04.bce-qa.example/login.php?id=42
