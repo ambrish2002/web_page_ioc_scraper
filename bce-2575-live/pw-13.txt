@@ -1,0 +1,17 @@
+# pw13-feed pw13-list
+5724afe72862955217cc78d608cc6ea1b657811e5d2e8e3a8b79ec2ec3af2f9f
+6f244bd715cd0d5eb2205f75cd316146c05ee8121401843d764b062b4b2bd82f
+c540892a1fb3a7fad1627a276c38b6c0
+2b9be463e16bf76959da73080790f1b2
+198.18.13.11
+198.18.13.12
+2001:db8:d::11
+2001:db8:d::12
+198.19.13.0/24
+198.19.13.128/25
+2001:db8:d:a::/64
+2001:db8:d:b::/64
+c2-pw13.bce-qa.example
+beacon-pw13.bce-qa.example
+https://drop-pw13.bce-qa.example/payload/run.exe
+http://phish-pw13.bce-qa.example/login.php?id=42
