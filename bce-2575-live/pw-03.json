@@ -1,0 +1,21 @@
+{
+  "feed": "pw03-feed pw03-list",
+  "iocs": [
+    "4328c5323f1533bda7ed1b2da43d6dcbbce40fdfa93252b8f6c3de774bf27fa2",
+    "775805734384b4ba82873d28ef8d7ce609a2e19c5ef83841d3019991f5ffd6b8",
+    "494e7bcedd1d35c257136eec84f2d3d5",
+    "694c4da5014ffc2811c022a2833fed64",
+    "198.18.3.11",
+    "198.18.3.12",
+    "2001:db8:3::11",
+    "2001:db8:3::12",
+    "198.19.3.0/24",
+    "198.19.3.128/25",
+    "2001:db8:3:a::/64",
+    "2001:db8:3:b::/64",
+    "c2-pw03.bce-qa.example",
+    "beacon-pw03.bce-qa.example",
+    "https://drop-pw03.bce-qa.example/payload/run.exe",
+    "http://phish-pw03.bce-qa.example/login.php?id=42"
+  ]
+}
