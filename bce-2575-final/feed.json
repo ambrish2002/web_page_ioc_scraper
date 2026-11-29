@@ -1,0 +1,21 @@
+{
+  "feed": "BCE-2575 QA feed",
+  "iocs": [
+    "d7603c171bd21ba962812f0abcaf12fd3ff544d45066be5135033ee39b27877f",
+    "a5c1ab3d0dbd290f612073882b873eb166cba677591d664f0b9d5498bf91efd5",
+    "e42559bd291ba820a96053b34954a840",
+    "1ec10eb988c19ebd656f4db7c2706e2b",
+    "203.0.113.45",
+    "198.51.100.77",
+    "2001:db8:abcd:12::1",
+    "2001:db8::bad:1",
+    "192.0.2.0/24",
+    "203.0.113.128/25",
+    "2001:db8:dead::/48",
+    "2001:db8:beef:1::/64",
+    "c2-server.bce-qa.example",
+    "beacon.bce-qa.example",
+    "https://malware-drop.bce-qa.example/payload/run.exe",
+    "http://phish-login.bce-qa.example/secure/login.php?id=42"
+  ]
+}
