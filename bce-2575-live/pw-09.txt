@@ -1,0 +1,17 @@
+# pw09-feed pw09-list
+bd10ca5087c99304f47da4b582938cbe140b22e9e431249c2647dd000aee9f41
+ba0f8b4ba6d05bb81656738be4ce1201e6a5ba58aac985073616b5af718e0548
+8f181ecd2716173f4067c997606a52c1
+21db5fc576084408f642c69925de02a8
+198.18.9.11
+198.18.9.12
+2001:db8:9::11
+2001:db8:9::12
+198.19.9.0/24
+198.19.9.128/25
+2001:db8:9:a::/64
+2001:db8:9:b::/64
+c2-pw09.bce-qa.example
+beacon-pw09.bce-qa.example
+https://drop-pw09.bce-qa.example/payload/run.exe
+http://phish-pw09.bce-qa.example/login.php?id=42
