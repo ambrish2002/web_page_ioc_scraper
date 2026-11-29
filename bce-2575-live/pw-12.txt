@@ -1,0 +1,17 @@
+# pw12-feed pw12-list
+ea74d7091419111df091acafff55b41a70a50a92ee2c828c3865415f31998f1f
+575086cbecdea1500d867afca25540453995848a38f44cb51499448c663fcc5f
+76dd6f88e67f6d84d4374daccc57eea2
+39a43176f8da1a48dd00c5746acc2eb2
+198.18.12.11
+198.18.12.12
+2001:db8:c::11
+2001:db8:c::12
+198.19.12.0/24
+198.19.12.128/25
+2001:db8:c:a::/64
+2001:db8:c:b::/64
+c2-pw12.bce-qa.example
+beacon-pw12.bce-qa.example
+https://drop-pw12.bce-qa.example/payload/run.exe
+http://phish-pw12.bce-qa.example/login.php?id=42
