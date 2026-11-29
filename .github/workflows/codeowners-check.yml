@@ -1,0 +1,29 @@
+name: CODEOWNERS check
+
+# Required status check for main/beta (NCTE-670). Fails if .github/CODEOWNERS
+# is missing, empty, or has a rule without an @owner.
+on:
+  pull_request:
+    branches: [main, master, beta]
+  push:
+    branches: [main, master, beta]
+
+permissions:
+  contents: read
+
+jobs:
+  codeowners:
+    name: CODEOWNERS check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate CODEOWNERS
+        run: |
+          f=.github/CODEOWNERS
+          [ -f "$f" ] || { echo "::error::$f is missing"; exit 1; }
+          rules=$(grep -Ev '^[[:space:]]*(#|$)' "$f" || true)
+          [ -n "$rules" ] || { echo "::error::$f has no rules"; exit 1; }
+          bad=$(printf '%s\n' "$rules" | grep -Ev '^[^[:space:]]+([[:space:]]+@[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)?)+[[:space:]]*$' || true)
+          [ -z "$bad" ] || { echo "::error::Rule without a valid @owner:"; echo "$bad"; exit 1; }
+          echo "CODEOWNERS OK"
