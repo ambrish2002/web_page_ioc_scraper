@@ -1,0 +1,17 @@
+# pw10-feed pw10-list
+ec7afcf071cc3bc913fcbdbc9ea1f28bd4b27f2fa7c5e49ed6b10a27111c62a9
+58415c3239e7b9521d94ac17f43c472bcc09660a5ffb683efa2a60085f97b5fa
+37ae376ce4f0c5e09bb447cb206fb1fe
+ee7d2346952837561c756af3d7fcf116
+198.18.10.11
+198.18.10.12
+2001:db8:a::11
+2001:db8:a::12
+198.19.10.0/24
+198.19.10.128/25
+2001:db8:a:a::/64
+2001:db8:a:b::/64
+c2-pw10.bce-qa.example
+beacon-pw10.bce-qa.example
+https://drop-pw10.bce-qa.example/payload/run.exe
+http://phish-pw10.bce-qa.example/login.php?id=42
