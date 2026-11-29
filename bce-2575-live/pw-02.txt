@@ -1,0 +1,17 @@
+# pw02-feed pw02-list
+737a2da07a37f7ef16a5c25aa76b945ac0011d05d3b5b7a8259a6ddb6d176f2b
+d3c1861a2f8d1dca63a57e8e476b58dc95eeaba4c7fd7e1260047a3789173739
+96f9da74ca54002ccf258224c0520110
+80000c3e5492643aa6f2ab9e2e5dc51c
+198.18.2.11
+198.18.2.12
+2001:db8:2::11
+2001:db8:2::12
+198.19.2.0/24
+198.19.2.128/25
+2001:db8:2:a::/64
+2001:db8:2:b::/64
+c2-pw02.bce-qa.example
+beacon-pw02.bce-qa.example
+https://drop-pw02.bce-qa.example/payload/run.exe
+http://phish-pw02.bce-qa.example/login.php?id=42
