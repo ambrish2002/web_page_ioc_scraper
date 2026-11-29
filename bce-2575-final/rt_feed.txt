@@ -7,11 +7,9 @@ e42559bd291ba820a96053b34954a840
 198.51.100.77
 2001:db8:abcd:12::1
 2001:db8::bad:1
-192.0.2.0/24
 203.0.113.128/25
 2001:db8:dead::/48
 2001:db8:beef:1::/64
 c2-server.bce-qa.example
-beacon.bce-qa.example
 https://malware-drop.bce-qa.example/payload/run.exe
 http://phish-login.bce-qa.example/secure/login.php?id=42
