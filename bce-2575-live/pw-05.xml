@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed>
+  <title>pw05-feed pw05-list</title>
+  <ioc>2f2f8f494e8a6a0e611c3bc21d412e6cce568091a2593d2f3ebad71f404452cc</ioc>
+  <ioc>9da7ac90855517563ac51093193aa3cc2cf1ae13b1e7b86ece9e48af7c26ae02</ioc>
+  <ioc>9ae5a6765f37edffb4d40b46b7eadd8c</ioc>
+  <ioc>78b47739d9a15295773a24496c54e2ba</ioc>
+  <ioc>198.18.5.11</ioc>
+  <ioc>198.18.5.12</ioc>
+  <ioc>2001:db8:5::11</ioc>
+  <ioc>2001:db8:5::12</ioc>
+  <ioc>198.19.5.0/24</ioc>
+  <ioc>198.19.5.128/25</ioc>
+  <ioc>2001:db8:5:a::/64</ioc>
+  <ioc>2001:db8:5:b::/64</ioc>
+  <ioc>c2-pw05.bce-qa.example</ioc>
+  <ioc>beacon-pw05.bce-qa.example</ioc>
+  <ioc>https://drop-pw05.bce-qa.example/payload/run.exe</ioc>
+  <ioc>http://phish-pw05.bce-qa.example/login.php?id=42</ioc>
+</feed>
