@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed>
+  <title>pw06-feed pw06-list</title>
+  <ioc>1186d51a89db2fa4f8bae2c7f2ab7d8ba0e90be34d2570a1d725007114162d7a</ioc>
+  <ioc>23ad8b549d3952f976b5044b62ea1b588bcedf846498a34351b88260b5ac7cdb</ioc>
+  <ioc>bb3e9b7e2f73744fe7d49c83c51f4606</ioc>
+  <ioc>35f77dd7df3c5d759e504ca6c7abb62f</ioc>
+  <ioc>198.18.6.11</ioc>
+  <ioc>198.18.6.12</ioc>
+  <ioc>2001:db8:6::11</ioc>
+  <ioc>2001:db8:6::12</ioc>
+  <ioc>198.19.6.0/24</ioc>
+  <ioc>198.19.6.128/25</ioc>
+  <ioc>2001:db8:6:a::/64</ioc>
+  <ioc>2001:db8:6:b::/64</ioc>
+  <ioc>c2-pw06.bce-qa.example</ioc>
+  <ioc>beacon-pw06.bce-qa.example</ioc>
+  <ioc>https://drop-pw06.bce-qa.example/payload/run.exe</ioc>
+  <ioc>http://phish-pw06.bce-qa.example/login.php?id=42</ioc>
+</feed>
