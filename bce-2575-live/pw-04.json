@@ -1,0 +1,21 @@
+{
+  "feed": "pw04-feed pw04-list",
+  "iocs": [
+    "1bb134a5b869f40b5161a9c1beb21d2d8036554a4074f403d877fda4e40aa43c",
+    "f32f9d2d2a3eac2d2f2dc6ea154f5c005f8430c797fdf416a570ac8126b4d9b0",
+    "622cd4c6b208a6f62ae0bcfab42613a9",
+    "6f7d0f54ff3a3a09b66a43db5ae75752",
+    "198.18.4.11",
+    "198.18.4.12",
+    "2001:db8:4::11",
+    "2001:db8:4::12",
+    "198.19.4.0/24",
+    "198.19.4.128/25",
+    "2001:db8:4:a::/64",
+    "2001:db8:4:b::/64",
+    "c2-pw04.bce-qa.example",
+    "beacon-pw04.bce-qa.example",
+    "https://drop-pw04.bce-qa.example/payload/run.exe",
+    "http://phish-pw04.bce-qa.example/login.php?id=42"
+  ]
+}
