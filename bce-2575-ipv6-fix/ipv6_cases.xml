@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ThreatFeed>
+  <IOC id="1">
+    <ipv6>2001:db8:4b1::1</ipv6>
+    <ipv6_full>2001:0db8:04b1:0000:0000:0000:0000:00f1</ipv6_full>
+    <ipv6_link_local>fe80::4b1:1</ipv6_link_local>
+    <ipv6_cidr>2001:db8:4b1:100::/56</ipv6_cidr>
+    <ipv4>198.51.100.41</ipv4>
+    <ipv4_cidr>10.42.0.0/16</ipv4_cidr>
+    <domain>c2.xml-ipv6case.example.com</domain>
+    <md5>b35e03b460dca18e9809da1b54b0b0cf</md5>
+    <sha256>01b7d66b8a163a0bad53c405f03de9fc5ac24dcedc9130833e7cfd489cdc61e8</sha256>
+  </IOC>
+  <IOC id="2">
+    <ipv6>2001:db8:4b1::1</ipv6>
+    <note>IPv6 at the end of a sentence: block 2001:db8:4b1::4.</note>
+    <note>IPv6 CIDR at the end of a sentence: block 2001:db8:4b2::/48.</note>
+    <list>2001:db8:4b1::5, 2001:db8:4b1::6</list>
+    <endpoint>[2001:db8:4b1::7]:443</endpoint>
+    <rule>src=2001:db8:4b1::8</rule>
+    <flow>2001:db8:4b1::9|tcp|443</flow>
+    <note>Quoted IPv6: "2001:db8:4b1::a"</note>
+    <items><item>2001:db8:4b1::b</item><item>2001:db8:4b1::c</item></items>
+    <note>IPv4 seen 198.51.100.42 twice. Payload http://dl.xml-ipv6case.example.com/stage2.bin seen.</note>
+  </IOC>
+  <NotIOC>
+    <mac>00:1a:2b:3c:4d:5e</mac>
+    <time>10:45:30</time>
+    <zone>fe80::4b1:2%eth0</zone>
+    <invalid>2001:db8:4b1::12345</invalid>
+    <catch_all>::/0</catch_all>
+    <code>interface::1</code>
+  </NotIOC>
+</ThreatFeed>

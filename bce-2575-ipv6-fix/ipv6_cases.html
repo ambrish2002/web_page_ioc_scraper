@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head><title>IPv6 fix test - HTML</title></head>
+<body>
+<h1>IPv6 extraction cases (HTML)</h1>
+<table border="1">
+<tr><th>Case</th><th>Value</th></tr>
+<tr><td>IPv6 in a table cell</td><td>2001:db8:4a1::1</td></tr>
+<tr><td>IPv6 full form with leading zeros</td><td>2001:0db8:04a1:0000:0000:0000:0000:00f1</td></tr>
+<tr><td>IPv6 link-local</td><td>fe80::4a1:1</td></tr>
+<tr><td>Duplicate of the first cell (one IOC)</td><td>2001:db8:4a1::1</td></tr>
+<tr><td>IPv6 CIDR in a table cell</td><td>2001:db8:4a1:100::/56</td></tr>
+<tr><td>IPv4</td><td>192.0.2.41</td></tr>
+<tr><td>IPv4 CIDR</td><td>10.41.0.0/16</td></tr>
+<tr><td>Domain</td><td>c2.html-ipv6case.example.com</td></tr>
+<tr><td>MD5</td><td>84147d491b0c4b59354c0a773b975b33</td></tr>
+<tr><td>SHA256</td><td>7305c0f273b2ef9bce57fdaf9220994f20312315106a926adcbc30f63af2a252</td></tr>
+</table>
+<p>IPv6 at the end of a sentence: block 2001:db8:4a1::4.</p>
+<p>IPv6 CIDR at the end of a sentence: block 2001:db8:4a2::/48.</p>
+<p>Comma-separated IPv6 list: 2001:db8:4a1::5, 2001:db8:4a1::6</p>
+<p>IPv6 in brackets with a port: [2001:db8:4a1::7]:443</p>
+<p><code>src=2001:db8:4a1::8</code></p>
+<p><code>2001:db8:4a1::9|tcp|443</code></p>
+<p>Quoted IPv6: "2001:db8:4a1::a"</p>
+<ul><li>2001:db8:4a1::b</li><li>2001:db8:4a1::c</li></ul>
+<p>IPv4 seen 192.0.2.42 twice. Payload http://dl.html-ipv6case.example.com/stage2.bin seen.</p>
+<h2>Must NOT be pulled</h2>
+<table border="1">
+<tr><td>MAC address</td><td>00:1a:2b:3c:4d:5e</td></tr>
+<tr><td>Time</td><td>10:45:30</td></tr>
+<tr><td>IPv6 with zone ID</td><td>fe80::4a1:2%eth0</td></tr>
+<tr><td>Invalid IPv6 (5-digit group)</td><td>2001:db8:4a1::12345</td></tr>
+<tr><td>Catch-all range</td><td>::/0</td></tr>
+<tr><td>Code text</td><td>interface::1</td></tr>
+</table>
+</body>
+</html>
