@@ -1,0 +1,35 @@
+{
+  "ipv4": [
+    "203.0.113.24",
+    "198.51.100.73",
+    "192.0.2.145"
+  ],
+  "ipv6": [
+    "2001:db8:5c2::17",
+    "2001:db8:a41:7::9"
+  ],
+  "ipv4_cidr": [
+    "203.0.113.128/25",
+    "198.51.100.64/26"
+  ],
+  "ipv6_cidr": [
+    "2001:db8:7700::/40"
+  ],
+  "domain": [
+    "malware-c2.example.com",
+    "phishing-login.example.net",
+    "dropper-cdn.example.org"
+  ],
+  "url": [
+    "http://malware-c2.example.com/payload/update.exe",
+    "https://phishing-login.example.net/secure/login.php"
+  ],
+  "md5": [
+    "7381e95e07b373fc8de08337a3472e8b",
+    "2866af5a74a2695189afb7fbb4c84e0a"
+  ],
+  "sha256": [
+    "cb6b6f0ffcf6f115d0ad05b51335fe4d91c7d39f11fcbcb300ff399c4943bfa2",
+    "8d49e6627c76fce2e99cddf31c90953dd43000a845a7e5d40323f8efcef822fd"
+  ]
+}
