@@ -4,19 +4,14 @@
       "id": 0,
       "ipv4": "164.29.7.190",
       "ipv6": "8cd0:7d62:7248:4771:347a:2c83:d806:1045",
-      "ipv4_cidr": "192.0.2.0/24",
       "ipv6_cidr": "2001:db8:85a3::/64",
-      "domain": "malicious0.example.com",
-      "url": "http://malicious0.example.com/payload0.exe",
       "md5": "3b8faa1837f8a88b17fc695a07a0ca6e",
       "sha256": "b38a088ca65ed389b74d0fb132e706298fadc1a606cb0fb39a1de644815ef6d1"
     },
     {
       "id": 1,
       "network": {
-        "ipv4": "140.108.57.115",
         "ipv6": "8e6f:353:51be:d860:ae35:8e45:4f9b:6e3d",
-	"ipv4_cidr": "10.0.0.0/8",
 	"ipv6_cidr": "2001:db8:85a3::/48"
       },
       "host": {
@@ -33,7 +28,6 @@
       "indicator": {
         "network": {
           "addresses": {
-            "ipv4": "207.12.187.118",
             "ipv6": "3fe9:c1cf:2858:961b:b928:6273:239c:1776",
 	    "ipv4_cidr": "10.2.0.0/16",
 	    "ipv6_cidr": "2001:db8::/32"
